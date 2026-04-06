@@ -1,1 +1,21 @@
+# Foundry
+cache/
+out/
 broadcast/
+lib/
+
+# Dependencies
+node_modules/
+frontend/node_modules/
+
+# Env
+.env
+.env.local
+*.env
+
+# Build
+dist/
+.wrangler/
+
+# OS
+.DS_Store
