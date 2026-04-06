@@ -1,0 +1,10 @@
+{
+  "name": "Predict Me If You Can",
+  "description": "Onchain prediction markets on Base. Bet on crypto, politics, sports. AMM-powered, trade anytime.",
+  "url": "https://vyrwv641sc1gnduxfegx8ad8ztgiiq35.runable.site",
+  "iconUrl": "https://vyrwv641sc1gnduxfegx8ad8ztgiiq35.runable.site/icon.png",
+  "splashImageUrl": "https://vyrwv641sc1gnduxfegx8ad8ztgiiq35.runable.site/og-image.png",
+  "version": "1",
+  "chain": "base",
+  "category": "defi"
+}
